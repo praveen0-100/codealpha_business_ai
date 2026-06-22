@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NexusAI — AI-Powered Business Support Chatbot with instant responses, predefined training patterns, and seamless website integration.">
+    <meta name="keywords" content="AI chatbot, business support, customer service, NexusAI, chatbot assistant">
+    <meta name="author" content="Praveen Prabakarn">
+    <title>NexusAI — AI-Powered Business Support Chatbot</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Marked.js for Markdown -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <!-- Highlight.js for Code -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark-dimmed.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== WEBSITE ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <div class="nav-logo-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                </div>
+                <span>NexusAI</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-orb hero-orb-1"></div>
+            <div class="hero-orb hero-orb-2"></div>
+            <div class="hero-grid"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">🤖 AI-Powered Business Support</div>
+            <h1>Smart Customer Support<br><span class="gradient-text">Powered by AI</span></h1>
+            <p>Experience instant, intelligent responses to all your business queries. Our AI chatbot understands your needs and delivers precise answers 24/7.</p>
+            <div class="hero-actions">
+                <button class="btn btn-primary" onclick="openChatbot()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+                    Try Chatbot Now
+                </button>
+                <a href="#services" class="btn btn-secondary">Explore Services</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat"><strong>50+</strong><span>Trained Patterns</span></div>
+                <div class="stat"><strong>20+</strong><span>Intent Categories</span></div>
+                <div class="stat"><strong>< 1s</strong><span>Response Time</span></div>
+                <div class="stat"><strong>24/7</strong><span>Availability</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge">Our Services</span>
+                <h2>What We Offer</h2>
+                <p>Comprehensive technology solutions tailored to your business needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🌐</div>
+                    <h3>Web Development</h3>
+                    <p>Business websites, e-commerce platforms, portfolio sites, and custom web applications built with modern technologies.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📱</div>
+                    <h3>Mobile App Development</h3>
+                    <p>Android and iOS applications using Flutter and React Native for cross-platform excellence.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">☁️</div>
+                    <h3>Cloud Solutions</h3>
+                    <p>Scalable cloud infrastructure, migration services, and DevOps automation for your enterprise.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🤖</div>
+                    <h3>AI & Machine Learning</h3>
+                    <p>Chatbot development, predictive analytics, NLP applications, and intelligent automation solutions.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔧</div>
+                    <h3>Technical Support</h3>
+                    <p>24/7 technical assistance, system monitoring, and rapid issue resolution for your business.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔄</div>
+                    <h3>Digital Transformation</h3>
+                    <p>End-to-end digital transformation services to modernize your business operations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section section-dark" id="pricing">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge">Pricing</span>
+                <h2>Transparent Pricing</h2>
+                <p>Choose the package that fits your project requirements</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-tier">Basic</div>
+                    <div class="pricing-price">₹5,000<span>+</span></div>
+                    <p class="pricing-desc">Perfect for small projects and startups</p>
+                    <ul class="pricing-features">
+                        <li>✓ Single Page Website</li>
+                        <li>✓ Responsive Design</li>
+                        <li>✓ Basic SEO Setup</li>
+                        <li>✓ Contact Form</li>
+                        <li>✓ 1 Week Delivery</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="openChatbot()">Get Started</button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="pricing-badge">Most Popular</div>
+                    <div class="pricing-tier">Professional</div>
+                    <div class="pricing-price">₹20,000<span>+</span></div>
+                    <p class="pricing-desc">Ideal for growing businesses</p>
+                    <ul class="pricing-features">
+                        <li>✓ Multi-Page Website</li>
+                        <li>✓ Custom Design</li>
+                        <li>✓ Advanced SEO</li>
+                        <li>✓ CMS Integration</li>
+                        <li>✓ Analytics Dashboard</li>
+                        <li>✓ 2-4 Weeks Delivery</li>
+                    </ul>
+                    <button class="btn btn-primary" onclick="openChatbot()">Get Started</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-tier">Enterprise</div>
+                    <div class="pricing-price">Custom</div>
+                    <p class="pricing-desc">For large-scale enterprise solutions</p>
+                    <ul class="pricing-features">
+                        <li>✓ Full-Stack Development</li>
+                        <li>✓ AI Integration</li>
+                        <li>✓ Cloud Deployment</li>
+                        <li>✓ Dedicated Support</li>
+                        <li>✓ Custom Timeline</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="openChatbot()">Contact Us</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge">About Us</span>
+                <h2>Who We Are</h2>
+                <p>A technology company providing cutting-edge solutions for businesses of all sizes</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>We are a technology company based in <strong>Chennai, India</strong>, providing software development, cloud solutions, web applications, and AI-powered services for businesses of all sizes.</p>
+                    <p>Our team of skilled developers and AI engineers is dedicated to delivering innovative solutions that drive digital transformation and business growth.</p>
+                    <div class="about-highlights">
+                        <div class="highlight"><strong>5+</strong><span>Years Experience</span></div>
+                        <div class="highlight"><strong>100+</strong><span>Projects Delivered</span></div>
+                        <div class="highlight"><strong>50+</strong><span>Happy Clients</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-dark" id="contact">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge">Contact</span>
+                <h2>Get In Touch</h2>
+                <p>Reach out to us for any queries or project discussions</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <h3>Email</h3>
+                    <p>support@company.com</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h3>Phone</h3>
+                    <p>+91-9876543210</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h3>Location</h3>
+                    <p>Chennai, India</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">🕐</div>
+                    <h3>Business Hours</h3>
+                    <p>Mon - Fri: 9 AM - 6 PM</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="nav-logo">
+                    <div class="nav-logo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+                    <span>NexusAI</span>
+                </div>
+                <p>AI-Powered Business Support Assistant</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 NexusAI. Built by Praveen Prabakarn. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- ===================================================================
+         CHATBOT WIDGET
+         =================================================================== -->
+
+    <!-- Chat Toggle Button -->
+    <button class="chat-toggle-btn" id="chatToggleBtn" title="Open Chat Assistant">
+        <div class="chat-toggle-icon" id="chatToggleIcon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+        </div>
+        <div class="chat-toggle-close" id="chatToggleClose">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </div>
+        <span class="chat-toggle-pulse"></span>
+    </button>
+
+    <!-- Chat Window -->
+    <div class="chatbot-window" id="chatbotWindow">
+        <!-- Chat Header -->
+        <div class="chat-header">
+            <div class="chat-header-left">
+                <div class="chat-avatar">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                </div>
+                <div class="chat-header-info">
+                    <h3>NexusAI Assistant</h3>
+                    <div class="chat-status">
+                        <span class="status-dot-chat"></span>
+                        <span id="chatStatusText">Online</span>
+                    </div>
+                </div>
+            </div>
+            <div class="chat-header-actions">
+                <button class="chat-header-btn" id="darkModeToggle" title="Toggle Dark Mode">
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                </button>
+                <button class="chat-header-btn" id="clearChatBtn" title="Clear Chat">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a2 2 0 012-2h4a2 2 0 012 2v2"/></svg>
+                </button>
+                <button class="chat-header-btn" id="minimizeChatBtn" title="Minimize">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Chat Messages -->
+        <div class="chat-messages" id="chatMessages">
+            <!-- Welcome message injected by JS -->
+        </div>
+
+        <!-- Quick Action Buttons -->
+        <div class="quick-actions" id="quickActions">
+            <button class="quick-btn" data-action="about">🏢 About Us</button>
+            <button class="quick-btn" data-action="services">🛠️ Services</button>
+            <button class="quick-btn" data-action="pricing">💰 Pricing</button>
+            <button class="quick-btn" data-action="contact">📞 Contact</button>
+            <button class="quick-btn" data-action="hours">🕐 Hours</button>
+            <button class="quick-btn" data-action="faq">❓ FAQs</button>
+        </div>
+
+        <!-- Chat Input -->
+        <div class="chat-input-area">
+            <div class="chat-input-wrapper">
+                <input
+                    type="text"
+                    id="chatInput"
+                    placeholder="Type your message..."
+                    autocomplete="off"
+                    spellcheck="true"
+                >
+                <button class="chat-send-btn" id="chatSendBtn" disabled>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                </button>
+            </div>
+            <div class="chat-powered">Powered by NexusAI • Groq LLM</div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
